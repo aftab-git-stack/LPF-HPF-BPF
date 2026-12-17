@@ -113,9 +113,11 @@ tabulation hpf | S.No | Frequency | Output Voltage ($V_o$) | Gain ($\text{dB}$) 
 <img width="1055" height="537" alt="image" src="https://github.com/user-attachments/assets/1b24ba4f-6fd5-4e79-96c7-5a913eff0217" />
 
 # PRACTICAL GRPAH:
-<img width="1041" height="1600" alt="image" src="https://github.com/user-attachments/assets/69159741-fe29-46fb-b722-d2e5965b3ad5" />
-<img width="1269" height="1599" alt="image" src="https://github.com/user-attachments/assets/62f596dd-1402-4ec9-a425-91051a803f9e" />
-<img width="1147" height="1600" alt="image" src="https://github.com/user-attachments/assets/8e5718db-0227-42b6-a315-6fb6ca03de81" />
+<img width="1280" height="960" alt="image" src="https://github.com/user-attachments/assets/d70c97dc-c410-494a-a6d6-91848b1b21e9" />
+
+<img width="1280" height="960" alt="image" src="https://github.com/user-attachments/assets/477d9e15-4cb3-45fc-b583-4790460e453f" />
+
+<img width="1280" height="960" alt="image" src="https://github.com/user-attachments/assets/f08533d0-1543-4b7f-9245-f7268f919055" />
 
 
 # PROCEDURE - (LPF & HPF):
